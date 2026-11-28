@@ -9,6 +9,9 @@
 - pkg:nuget/CodePackage.DataAccess@1.0.7
 - pkg:nuget/CodePackage.DataAccess@1.0.8
 - pkg:nuget/CodePackage.DataAccess@1.0.9
+- pkg:nuget/CodePackage.DataAccess@18.0.12
+- pkg:nuget/CodePackage.DataAccess@18.0.13
+- pkg:nuget/CodePackage.DataAccess@18.0.16
 - pkg:nuget/CodePackage.DataAccess@2.0.0
 - pkg:nuget/CodePackage.DataAccess@2.0.1
 - pkg:nuget/CodePackage.DataAccess@3.0.1
