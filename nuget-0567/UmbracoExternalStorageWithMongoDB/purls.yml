@@ -5,3 +5,7 @@
 - pkg:nuget/UmbracoExternalStorageWithMongoDB@12.0.0
 - pkg:nuget/UmbracoExternalStorageWithMongoDB@12.0.1
 - pkg:nuget/UmbracoExternalStorageWithMongoDB@13.0.0
+- pkg:nuget/UmbracoExternalStorageWithMongoDB@17.0.1
+- pkg:nuget/UmbracoExternalStorageWithMongoDB@17.0.2
+- pkg:nuget/UmbracoExternalStorageWithMongoDB@17.0.3
+- pkg:nuget/UmbracoExternalStorageWithMongoDB@17.0.4
