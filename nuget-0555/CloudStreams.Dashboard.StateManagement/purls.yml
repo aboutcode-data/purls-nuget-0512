@@ -33,3 +33,5 @@
 - pkg:nuget/CloudStreams.Dashboard.StateManagement@0.81.0
 - pkg:nuget/CloudStreams.Dashboard.StateManagement@0.82.0
 - pkg:nuget/CloudStreams.Dashboard.StateManagement@0.87.0
+- pkg:nuget/CloudStreams.Dashboard.StateManagement@0.92.0
+- pkg:nuget/CloudStreams.Dashboard.StateManagement@0.95.0
