@@ -91,6 +91,7 @@
 - pkg:nuget/TUnit.Assertions.FSharp@1.74.0
 - pkg:nuget/TUnit.Assertions.FSharp@1.75.0
 - pkg:nuget/TUnit.Assertions.FSharp@1.81.16
+- pkg:nuget/TUnit.Assertions.FSharp@1.88.3
 - pkg:nuget/TUnit.Assertions.FSharp@1.9.42
 - pkg:nuget/TUnit.Assertions.FSharp@1.9.81
 - pkg:nuget/TUnit.Assertions.FSharp@1.9.85
