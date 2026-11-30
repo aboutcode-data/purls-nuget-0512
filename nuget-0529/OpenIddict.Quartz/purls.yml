@@ -64,6 +64,7 @@
 - pkg:nuget/OpenIddict.Quartz@7.0.0-preview.3.25264.86
 - pkg:nuget/OpenIddict.Quartz@7.0.0-preview.4.25313.34
 - pkg:nuget/OpenIddict.Quartz@7.1.0
+- pkg:nuget/OpenIddict.Quartz@7.10.0
 - pkg:nuget/OpenIddict.Quartz@7.2.0
 - pkg:nuget/OpenIddict.Quartz@7.3.0
 - pkg:nuget/OpenIddict.Quartz@7.5.0
