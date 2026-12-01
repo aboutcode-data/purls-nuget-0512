@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Blazor.SignaturePads@11.0.231
 - pkg:nuget/Soenneker.Blazor.SignaturePads@11.0.238
 - pkg:nuget/Soenneker.Blazor.SignaturePads@11.0.267
+- pkg:nuget/Soenneker.Blazor.SignaturePads@11.0.274
 - pkg:nuget/Soenneker.Blazor.SignaturePads@4.0.1
 - pkg:nuget/Soenneker.Blazor.SignaturePads@4.0.112
 - pkg:nuget/Soenneker.Blazor.SignaturePads@4.0.13
