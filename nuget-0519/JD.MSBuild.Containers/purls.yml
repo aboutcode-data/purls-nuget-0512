@@ -1,2 +1,5 @@
 - pkg:nuget/JD.MSBuild.Containers@0.1.13
+- pkg:nuget/JD.MSBuild.Containers@0.1.14-ci.17
+- pkg:nuget/JD.MSBuild.Containers@0.1.14-ci.35
+- pkg:nuget/JD.MSBuild.Containers@0.1.14-ci.40
 - pkg:nuget/JD.MSBuild.Containers@0.1.14-ci.6
