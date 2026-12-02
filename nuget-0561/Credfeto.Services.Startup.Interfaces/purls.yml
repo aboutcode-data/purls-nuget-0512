@@ -617,6 +617,8 @@
 - pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.176.2380-main
 - pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.176.2381-main
 - pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.176.2382-main
+- pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.176.2383-main
+- pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.176.2384-main
 - pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.18.211-main
 - pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.18.212-main
 - pkg:nuget/Credfeto.Services.Startup.Interfaces@1.1.18.213-main
