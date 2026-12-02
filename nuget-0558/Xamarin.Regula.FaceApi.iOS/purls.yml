@@ -451,4 +451,5 @@
 - pkg:nuget/Xamarin.Regula.FaceApi.iOS@8.5.1321-rc
 - pkg:nuget/Xamarin.Regula.FaceApi.iOS@8.5.1333-rc
 - pkg:nuget/Xamarin.Regula.FaceApi.iOS@8.5.1373-nightly
+- pkg:nuget/Xamarin.Regula.FaceApi.iOS@8.5.1374
 - pkg:nuget/Xamarin.Regula.FaceApi.iOS@9.8.1038-rc
