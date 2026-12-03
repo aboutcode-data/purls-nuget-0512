@@ -2,6 +2,7 @@
 - pkg:nuget/Alvecta.Foundation.Application.Contracts@1.0.18
 - pkg:nuget/Alvecta.Foundation.Application.Contracts@1.0.3
 - pkg:nuget/Alvecta.Foundation.Application.Contracts@10.3.101
+- pkg:nuget/Alvecta.Foundation.Application.Contracts@10.4.104
 - pkg:nuget/Alvecta.Foundation.Application.Contracts@2.4.31
 - pkg:nuget/Alvecta.Foundation.Application.Contracts@5.0.48
 - pkg:nuget/Alvecta.Foundation.Application.Contracts@5.0.49
