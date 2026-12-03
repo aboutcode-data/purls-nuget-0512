@@ -441,6 +441,8 @@
 - pkg:nuget/CTS.T4ChartDataAPI@4.7.72.590
 - pkg:nuget/CTS.T4ChartDataAPI@4.7.72.597
 - pkg:nuget/CTS.T4ChartDataAPI@4.7.72.6
+- pkg:nuget/CTS.T4ChartDataAPI@4.7.72.600
+- pkg:nuget/CTS.T4ChartDataAPI@4.7.72.603
 - pkg:nuget/CTS.T4ChartDataAPI@4.7.72.62
 - pkg:nuget/CTS.T4ChartDataAPI@4.7.72.63
 - pkg:nuget/CTS.T4ChartDataAPI@4.7.72.64
