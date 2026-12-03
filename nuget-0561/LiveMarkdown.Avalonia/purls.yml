@@ -17,3 +17,6 @@
 - pkg:nuget/LiveMarkdown.Avalonia@2.0.0-rc1
 - pkg:nuget/LiveMarkdown.Avalonia@2.0.1
 - pkg:nuget/LiveMarkdown.Avalonia@2.2.1
+- pkg:nuget/LiveMarkdown.Avalonia@2.5.1
+- pkg:nuget/LiveMarkdown.Avalonia@2.6.1
+- pkg:nuget/LiveMarkdown.Avalonia@2.7.0
