@@ -2,6 +2,7 @@
 - pkg:nuget/NewHeap.Platform.AI.AspNet.Common@23.0.1
 - pkg:nuget/NewHeap.Platform.AI.AspNet.Common@34.0.0
 - pkg:nuget/NewHeap.Platform.AI.AspNet.Common@37.0.0
+- pkg:nuget/NewHeap.Platform.AI.AspNet.Common@39.3.1
 - pkg:nuget/NewHeap.Platform.AI.AspNet.Common@4.0.0
 - pkg:nuget/NewHeap.Platform.AI.AspNet.Common@4.1.0
 - pkg:nuget/NewHeap.Platform.AI.AspNet.Common@4.3.1
