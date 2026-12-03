@@ -2,4 +2,7 @@
 - pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@24.0.2
 - pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@24.1.0
 - pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@25.0.0
+- pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@26.0.0
+- pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@27.0.0
+- pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@28.2.1
 - pkg:nuget/Qyl.Telemetry.AutoInstrumentation.Hosting@9.0.1
