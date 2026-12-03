@@ -1,3 +1,4 @@
+- pkg:nuget/Aiursoft.Scanner.Abstractions@10.0.1
 - pkg:nuget/Aiursoft.Scanner.Abstractions@6.0.11
 - pkg:nuget/Aiursoft.Scanner.Abstractions@7.0.0
 - pkg:nuget/Aiursoft.Scanner.Abstractions@7.0.1
