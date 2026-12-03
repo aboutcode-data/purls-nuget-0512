@@ -315,6 +315,8 @@
 - pkg:nuget/Soenneker.Cosmos.Suite@11.0.3607
 - pkg:nuget/Soenneker.Cosmos.Suite@11.0.3610
 - pkg:nuget/Soenneker.Cosmos.Suite@11.0.3618
+- pkg:nuget/Soenneker.Cosmos.Suite@11.0.3628
+- pkg:nuget/Soenneker.Cosmos.Suite@11.0.3629
 - pkg:nuget/Soenneker.Cosmos.Suite@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Suite@2.0.2
 - pkg:nuget/Soenneker.Cosmos.Suite@2.0.3
