@@ -7,6 +7,11 @@
 - pkg:nuget/Soenneker.DNSimple.Client@11.0.651
 - pkg:nuget/Soenneker.DNSimple.Client@11.0.655
 - pkg:nuget/Soenneker.DNSimple.Client@11.0.656
+- pkg:nuget/Soenneker.DNSimple.Client@11.0.664
+- pkg:nuget/Soenneker.DNSimple.Client@11.0.671
+- pkg:nuget/Soenneker.DNSimple.Client@11.0.673
+- pkg:nuget/Soenneker.DNSimple.Client@11.0.674
+- pkg:nuget/Soenneker.DNSimple.Client@11.0.678
 - pkg:nuget/Soenneker.DNSimple.Client@3.0.1
 - pkg:nuget/Soenneker.DNSimple.Client@3.0.10
 - pkg:nuget/Soenneker.DNSimple.Client@3.0.100
