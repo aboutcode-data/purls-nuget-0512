@@ -6,3 +6,6 @@
 - pkg:nuget/Likvido.Identity@1.1.1
 - pkg:nuget/Likvido.Identity@1.1.11
 - pkg:nuget/Likvido.Identity@1.1.2
+- pkg:nuget/Likvido.Identity@2.0.0
+- pkg:nuget/Likvido.Identity@2.1.0
+- pkg:nuget/Likvido.Identity@3.0.0
