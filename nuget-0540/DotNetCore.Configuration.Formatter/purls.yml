@@ -1,3 +1,5 @@
+- pkg:nuget/DotNetCore.Configuration.Formatter@10.1.100
+- pkg:nuget/DotNetCore.Configuration.Formatter@11.0.100
 - pkg:nuget/DotNetCore.Configuration.Formatter@3.1.1
 - pkg:nuget/DotNetCore.Configuration.Formatter@5.0.0
 - pkg:nuget/DotNetCore.Configuration.Formatter@5.0.1
