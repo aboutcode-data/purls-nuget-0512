@@ -76,6 +76,10 @@
 - pkg:nuget/Soenneker.Blazor.Clarity@11.0.2327
 - pkg:nuget/Soenneker.Blazor.Clarity@11.0.2328
 - pkg:nuget/Soenneker.Blazor.Clarity@11.0.2364
+- pkg:nuget/Soenneker.Blazor.Clarity@11.0.2375
+- pkg:nuget/Soenneker.Blazor.Clarity@11.0.2381
+- pkg:nuget/Soenneker.Blazor.Clarity@11.0.2384
+- pkg:nuget/Soenneker.Blazor.Clarity@11.0.2389
 - pkg:nuget/Soenneker.Blazor.Clarity@2.0.1
 - pkg:nuget/Soenneker.Blazor.Clarity@2.0.2
 - pkg:nuget/Soenneker.Blazor.Clarity@2.0.3
