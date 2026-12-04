@@ -73,6 +73,7 @@
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.124
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.126
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.136
+- pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.137
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.16
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.33
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.343.38
