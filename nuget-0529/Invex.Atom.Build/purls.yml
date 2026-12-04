@@ -10,3 +10,4 @@
 - pkg:nuget/Invex.Atom.Build@5.1.0-rc.2
 - pkg:nuget/Invex.Atom.Build@5.2.0
 - pkg:nuget/Invex.Atom.Build@5.4.0-rc.5
+- pkg:nuget/Invex.Atom.Build@6.1.0-rc.2
