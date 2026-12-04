@@ -1,4 +1,9 @@
 - pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.100
+- pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.116
+- pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.117
+- pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.122
+- pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.124
+- pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.129
 - pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.88
 - pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.92
 - pkg:nuget/Soenneker.Gen.Razor.Routes@11.0.96
