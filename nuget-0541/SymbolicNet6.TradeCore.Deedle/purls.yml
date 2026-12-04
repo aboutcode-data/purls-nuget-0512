@@ -6,3 +6,5 @@
 - pkg:nuget/SymbolicNet6.TradeCore.Deedle@10.1.400-win127
 - pkg:nuget/SymbolicNet6.TradeCore.Deedle@10.1.400-win135
 - pkg:nuget/SymbolicNet6.TradeCore.Deedle@10.1.400-win142
+- pkg:nuget/SymbolicNet6.TradeCore.Deedle@10.1.400-win152
+- pkg:nuget/SymbolicNet6.TradeCore.Deedle@10.2.2
