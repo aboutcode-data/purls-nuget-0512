@@ -9,3 +9,6 @@
 - pkg:nuget/Flowise@0.0.0-dev.6
 - pkg:nuget/Flowise@0.0.0-dev.60
 - pkg:nuget/Flowise@0.0.0-dev.63
+- pkg:nuget/Flowise@1.0.1-dev.21
+- pkg:nuget/Flowise@1.0.1-dev.22
+- pkg:nuget/Flowise@1.0.1-dev.32
