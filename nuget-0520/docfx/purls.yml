@@ -223,6 +223,7 @@
 - pkg:nuget/docfx@2.8.0
 - pkg:nuget/docfx@2.8.1
 - pkg:nuget/docfx@2.8.2
+- pkg:nuget/docfx@2.82.0
 - pkg:nuget/docfx@2.9.0
 - pkg:nuget/docfx@2.9.1
 - pkg:nuget/docfx@2.9.2
