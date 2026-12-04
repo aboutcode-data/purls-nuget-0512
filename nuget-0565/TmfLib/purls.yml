@@ -12,3 +12,5 @@
 - pkg:nuget/TmfLib@2.2.3
 - pkg:nuget/TmfLib@2.2.4
 - pkg:nuget/TmfLib@2.2.5
+- pkg:nuget/TmfLib@3.0.0-preview.1
+- pkg:nuget/TmfLib@3.0.0-preview.2
