@@ -61,6 +61,7 @@
 - pkg:nuget/Mindee@3.8.0
 - pkg:nuget/Mindee@3.9.0
 - pkg:nuget/Mindee@4.0.0
+- pkg:nuget/Mindee@4.10.0
 - pkg:nuget/Mindee@4.2.0-rc1
 - pkg:nuget/Mindee@4.6.0
 - pkg:nuget/Mindee@4.9.0
