@@ -4,6 +4,10 @@
 - pkg:nuget/Soenneker.CalCom.HttpClients@11.0.183
 - pkg:nuget/Soenneker.CalCom.HttpClients@11.0.186
 - pkg:nuget/Soenneker.CalCom.HttpClients@11.0.187
+- pkg:nuget/Soenneker.CalCom.HttpClients@11.0.191
+- pkg:nuget/Soenneker.CalCom.HttpClients@11.0.195
+- pkg:nuget/Soenneker.CalCom.HttpClients@11.0.198
+- pkg:nuget/Soenneker.CalCom.HttpClients@11.0.200
 - pkg:nuget/Soenneker.CalCom.HttpClients@4.0.1
 - pkg:nuget/Soenneker.CalCom.HttpClients@4.0.10
 - pkg:nuget/Soenneker.CalCom.HttpClients@4.0.103
