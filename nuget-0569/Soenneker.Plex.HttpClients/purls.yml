@@ -5,6 +5,9 @@
 - pkg:nuget/Soenneker.Plex.HttpClients@11.0.187
 - pkg:nuget/Soenneker.Plex.HttpClients@11.0.191
 - pkg:nuget/Soenneker.Plex.HttpClients@11.0.193
+- pkg:nuget/Soenneker.Plex.HttpClients@11.0.199
+- pkg:nuget/Soenneker.Plex.HttpClients@11.0.203
+- pkg:nuget/Soenneker.Plex.HttpClients@11.0.208
 - pkg:nuget/Soenneker.Plex.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Plex.HttpClients@4.0.104
 - pkg:nuget/Soenneker.Plex.HttpClients@4.0.118

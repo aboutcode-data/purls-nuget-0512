@@ -5,6 +5,9 @@
 - pkg:nuget/Soenneker.OpenAq.HttpClients@11.0.184
 - pkg:nuget/Soenneker.OpenAq.HttpClients@11.0.187
 - pkg:nuget/Soenneker.OpenAq.HttpClients@11.0.190
+- pkg:nuget/Soenneker.OpenAq.HttpClients@11.0.197
+- pkg:nuget/Soenneker.OpenAq.HttpClients@11.0.200
+- pkg:nuget/Soenneker.OpenAq.HttpClients@11.0.205
 - pkg:nuget/Soenneker.OpenAq.HttpClients@4.0.106
 - pkg:nuget/Soenneker.OpenAq.HttpClients@4.0.111
 - pkg:nuget/Soenneker.OpenAq.HttpClients@4.0.118
