@@ -1,2 +1,3 @@
 - pkg:nuget/DimensionalQuantities.Extensions.Nautical@2.1.0
 - pkg:nuget/DimensionalQuantities.Extensions.Nautical@2.2.0
+- pkg:nuget/DimensionalQuantities.Extensions.Nautical@2.2.2
