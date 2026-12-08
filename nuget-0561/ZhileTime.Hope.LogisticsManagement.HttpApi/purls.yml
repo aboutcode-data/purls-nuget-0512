@@ -1,5 +1,6 @@
 - pkg:nuget/ZhileTime.Hope.LogisticsManagement.HttpApi@10.0.0
 - pkg:nuget/ZhileTime.Hope.LogisticsManagement.HttpApi@12.0.0
+- pkg:nuget/ZhileTime.Hope.LogisticsManagement.HttpApi@14.0.0
 - pkg:nuget/ZhileTime.Hope.LogisticsManagement.HttpApi@3.5.0
 - pkg:nuget/ZhileTime.Hope.LogisticsManagement.HttpApi@3.6.0
 - pkg:nuget/ZhileTime.Hope.LogisticsManagement.HttpApi@3.6.1
