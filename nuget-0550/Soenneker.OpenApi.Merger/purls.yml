@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.OpenApi.Merger@11.0.293
 - pkg:nuget/Soenneker.OpenApi.Merger@11.0.299
 - pkg:nuget/Soenneker.OpenApi.Merger@11.0.305
+- pkg:nuget/Soenneker.OpenApi.Merger@11.0.316
+- pkg:nuget/Soenneker.OpenApi.Merger@11.0.317
 - pkg:nuget/Soenneker.OpenApi.Merger@4.0.10
 - pkg:nuget/Soenneker.OpenApi.Merger@4.0.11
 - pkg:nuget/Soenneker.OpenApi.Merger@4.0.113
