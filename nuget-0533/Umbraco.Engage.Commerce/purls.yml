@@ -4,3 +4,4 @@
 - pkg:nuget/Umbraco.Engage.Commerce@13.0.0-rc.3
 - pkg:nuget/Umbraco.Engage.Commerce@13.1.0
 - pkg:nuget/Umbraco.Engage.Commerce@16.0.0
+- pkg:nuget/Umbraco.Engage.Commerce@17.0.1
