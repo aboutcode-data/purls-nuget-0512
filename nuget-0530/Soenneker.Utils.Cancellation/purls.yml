@@ -76,6 +76,7 @@
 - pkg:nuget/Soenneker.Utils.Cancellation@1.0.78
 - pkg:nuget/Soenneker.Utils.Cancellation@1.0.8
 - pkg:nuget/Soenneker.Utils.Cancellation@11.0.787
+- pkg:nuget/Soenneker.Utils.Cancellation@11.0.789
 - pkg:nuget/Soenneker.Utils.Cancellation@2.0.1
 - pkg:nuget/Soenneker.Utils.Cancellation@2.0.2
 - pkg:nuget/Soenneker.Utils.Cancellation@2.0.3
