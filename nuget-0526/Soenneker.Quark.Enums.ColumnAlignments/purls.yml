@@ -1,6 +1,7 @@
 - pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@11.0.82
 - pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@11.0.84
 - pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@11.0.87
+- pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@11.0.90
 - pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@3.0.1
 - pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@3.0.2
 - pkg:nuget/Soenneker.Quark.Enums.ColumnAlignments@3.0.3
