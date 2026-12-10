@@ -1189,3 +1189,4 @@
 - pkg:nuget/AWSSDK.MediaConnect@4.0.8
 - pkg:nuget/AWSSDK.MediaConnect@4.0.9.3
 - pkg:nuget/AWSSDK.MediaConnect@4.1.0
+- pkg:nuget/AWSSDK.MediaConnect@4.1.1.5
