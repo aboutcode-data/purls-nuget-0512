@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.HubSpot.Client@11.0.237
 - pkg:nuget/Soenneker.HubSpot.Client@11.0.246
 - pkg:nuget/Soenneker.HubSpot.Client@11.0.252
+- pkg:nuget/Soenneker.HubSpot.Client@11.0.268
 - pkg:nuget/Soenneker.HubSpot.Client@4.0.106
 - pkg:nuget/Soenneker.HubSpot.Client@4.0.108
 - pkg:nuget/Soenneker.HubSpot.Client@4.0.119
