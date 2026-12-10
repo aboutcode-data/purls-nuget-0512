@@ -23,6 +23,9 @@
 - pkg:nuget/Soenneker.GitHub.Repositories@11.0.1477
 - pkg:nuget/Soenneker.GitHub.Repositories@11.0.1484
 - pkg:nuget/Soenneker.GitHub.Repositories@11.0.1490
+- pkg:nuget/Soenneker.GitHub.Repositories@11.0.1494
+- pkg:nuget/Soenneker.GitHub.Repositories@11.0.1495
+- pkg:nuget/Soenneker.GitHub.Repositories@11.0.1497
 - pkg:nuget/Soenneker.GitHub.Repositories@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories@3.0.100
