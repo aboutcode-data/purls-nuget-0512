@@ -3,6 +3,7 @@
 - pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@11.0.175
 - pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@11.0.178
 - pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@11.0.180
+- pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@11.0.186
 - pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@3.0.1
 - pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@3.0.2
 - pkg:nuget/Soenneker.Extensions.IHttpContextAccessors@3.0.3
