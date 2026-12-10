@@ -1221,3 +1221,4 @@
 - pkg:nuget/AWSSDK.FMS@4.0.2.21
 - pkg:nuget/AWSSDK.FMS@4.0.3
 - pkg:nuget/AWSSDK.FMS@4.0.3.6
+- pkg:nuget/AWSSDK.FMS@4.1.0.5
