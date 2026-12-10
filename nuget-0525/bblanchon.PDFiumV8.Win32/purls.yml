@@ -136,3 +136,4 @@
 - pkg:nuget/bblanchon.PDFiumV8.Win32@158.0.8125
 - pkg:nuget/bblanchon.PDFiumV8.Win32@159.0.8138
 - pkg:nuget/bblanchon.PDFiumV8.Win32@159.0.8152
+- pkg:nuget/bblanchon.PDFiumV8.Win32@161.0.8206
