@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Neon.OpenApiClientUtil@11.0.269
 - pkg:nuget/Soenneker.Neon.OpenApiClientUtil@11.0.271
 - pkg:nuget/Soenneker.Neon.OpenApiClientUtil@11.0.274
+- pkg:nuget/Soenneker.Neon.OpenApiClientUtil@11.0.283
 - pkg:nuget/Soenneker.Neon.OpenApiClientUtil@4.0.109
 - pkg:nuget/Soenneker.Neon.OpenApiClientUtil@4.0.130
 - pkg:nuget/Soenneker.Neon.OpenApiClientUtil@4.0.133
