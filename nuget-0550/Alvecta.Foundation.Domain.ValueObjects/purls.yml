@@ -5,6 +5,7 @@
 - pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@10.4.105
 - pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@11.1.107
 - pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@11.2.108
+- pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@11.4.110
 - pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@2.4.31
 - pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@5.0.49
 - pkg:nuget/Alvecta.Foundation.Domain.ValueObjects@5.0.50

@@ -2,6 +2,7 @@
 - pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@10.4.105
 - pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@11.1.107
 - pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@11.2.108
+- pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@11.4.110
 - pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@5.0.49
 - pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@5.0.50
 - pkg:nuget/Alvecta.Foundation.Presentation.WebApi.AspNetCore@6.1.58
