@@ -3,6 +3,7 @@
 - pkg:nuget/Alvecta.Foundation.Application.Ports@10.4.105
 - pkg:nuget/Alvecta.Foundation.Application.Ports@11.1.107
 - pkg:nuget/Alvecta.Foundation.Application.Ports@11.2.108
+- pkg:nuget/Alvecta.Foundation.Application.Ports@11.4.110
 - pkg:nuget/Alvecta.Foundation.Application.Ports@2.4.31
 - pkg:nuget/Alvecta.Foundation.Application.Ports@5.0.48
 - pkg:nuget/Alvecta.Foundation.Application.Ports@5.0.49
