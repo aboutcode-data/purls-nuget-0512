@@ -196,5 +196,6 @@
 - pkg:nuget/GrayMint.Common.EntityFrameworkCore@2.1.314
 - pkg:nuget/GrayMint.Common.EntityFrameworkCore@2.1.323
 - pkg:nuget/GrayMint.Common.EntityFrameworkCore@3.0.13
+- pkg:nuget/GrayMint.Common.EntityFrameworkCore@3.0.17
 - pkg:nuget/GrayMint.Common.EntityFrameworkCore@3.0.3
 - pkg:nuget/GrayMint.Common.EntityFrameworkCore@3.0.9
