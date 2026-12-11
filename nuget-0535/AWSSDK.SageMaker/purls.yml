@@ -1329,3 +1329,4 @@
 - pkg:nuget/AWSSDK.SageMaker@4.0.8
 - pkg:nuget/AWSSDK.SageMaker@4.0.9
 - pkg:nuget/AWSSDK.SageMaker@4.1.7
+- pkg:nuget/AWSSDK.SageMaker@4.1.8.2

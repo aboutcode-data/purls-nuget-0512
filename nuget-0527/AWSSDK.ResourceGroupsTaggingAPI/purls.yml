@@ -1232,3 +1232,4 @@
 - pkg:nuget/AWSSDK.ResourceGroupsTaggingAPI@4.0.2.27
 - pkg:nuget/AWSSDK.ResourceGroupsTaggingAPI@4.0.4.3
 - pkg:nuget/AWSSDK.ResourceGroupsTaggingAPI@4.1.0.5
+- pkg:nuget/AWSSDK.ResourceGroupsTaggingAPI@4.1.0.6
