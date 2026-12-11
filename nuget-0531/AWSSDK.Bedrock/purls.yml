@@ -442,3 +442,4 @@
 - pkg:nuget/AWSSDK.Bedrock@4.0.8.2
 - pkg:nuget/AWSSDK.Bedrock@4.0.9
 - pkg:nuget/AWSSDK.Bedrock@4.0.9.1
+- pkg:nuget/AWSSDK.Bedrock@4.1.1.4
