@@ -110,5 +110,9 @@
 - pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.18.0
 - pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.20.1
 - pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.3.0
+- pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.31.1
+- pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.31.2
+- pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.35.0
+- pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.36.0
 - pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.8.3
 - pkg:nuget/Cratis.Arc.Chronicle.CodeAnalysis@25.8.4

@@ -32,6 +32,7 @@
 - pkg:nuget/Aiursoft.IpmiController@10.0.26
 - pkg:nuget/Aiursoft.IpmiController@10.0.28
 - pkg:nuget/Aiursoft.IpmiController@10.0.3
+- pkg:nuget/Aiursoft.IpmiController@10.0.30
 - pkg:nuget/Aiursoft.IpmiController@8.0.0
 - pkg:nuget/Aiursoft.IpmiController@8.0.1
 - pkg:nuget/Aiursoft.IpmiController@8.0.10
