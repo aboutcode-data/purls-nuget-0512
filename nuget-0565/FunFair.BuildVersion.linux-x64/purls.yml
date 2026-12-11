@@ -130,3 +130,5 @@
 - pkg:nuget/FunFair.BuildVersion.linux-x64@6.2.20.2588-main
 - pkg:nuget/FunFair.BuildVersion.linux-x64@6.2.20.2593-github-actions
 - pkg:nuget/FunFair.BuildVersion.linux-x64@6.2.20.2605-pull-435-merge
+- pkg:nuget/FunFair.BuildVersion.linux-x64@6.2.20.2612-main
+- pkg:nuget/FunFair.BuildVersion.linux-x64@6.2.21.2617-main

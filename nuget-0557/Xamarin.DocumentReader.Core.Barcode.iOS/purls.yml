@@ -94,6 +94,7 @@
 - pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.11.4030-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.11.4060-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.11.4121-rc
+- pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.12.4196-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.2.1641-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.3.2020-rc
 - pkg:nuget/Xamarin.DocumentReader.Core.Barcode.iOS@9.3.2053-rc
