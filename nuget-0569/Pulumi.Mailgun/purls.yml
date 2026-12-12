@@ -65,6 +65,7 @@
 - pkg:nuget/Pulumi.Mailgun@3.10.0-alpha.1795674834
 - pkg:nuget/Pulumi.Mailgun@3.10.0-alpha.1796265078
 - pkg:nuget/Pulumi.Mailgun@3.10.0-alpha.1796711735
+- pkg:nuget/Pulumi.Mailgun@3.10.0-alpha.1797002977
 - pkg:nuget/Pulumi.Mailgun@3.2.0
 - pkg:nuget/Pulumi.Mailgun@3.2.0-alpha.1634661701%2Bd2c39f7d
 - pkg:nuget/Pulumi.Mailgun@3.3.0
