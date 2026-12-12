@@ -1,1 +1,7 @@
+- pkg:nuget/GrayMint.Identity@1.0.10
+- pkg:nuget/GrayMint.Identity@1.0.11
+- pkg:nuget/GrayMint.Identity@1.0.12
 - pkg:nuget/GrayMint.Identity@1.0.3
+- pkg:nuget/GrayMint.Identity@1.1.1
+- pkg:nuget/GrayMint.Identity@1.1.11
+- pkg:nuget/GrayMint.Identity@1.1.9
