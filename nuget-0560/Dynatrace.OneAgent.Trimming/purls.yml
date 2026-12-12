@@ -124,6 +124,7 @@
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.347.75
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.347.79
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.347.86
+- pkg:nuget/Dynatrace.OneAgent.Trimming@1.347.99
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.349.100
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.349.119
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.349.123
@@ -145,6 +146,7 @@
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.104
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.120
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.128
+- pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.133
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.20
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.23
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.351.24
@@ -167,4 +169,5 @@
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.353.20
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.353.34
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.353.38
+- pkg:nuget/Dynatrace.OneAgent.Trimming@1.353.46
 - pkg:nuget/Dynatrace.OneAgent.Trimming@1.353.9
