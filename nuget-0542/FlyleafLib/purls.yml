@@ -21,6 +21,7 @@
 - pkg:nuget/FlyleafLib@3.11.10
 - pkg:nuget/FlyleafLib@3.11.14
 - pkg:nuget/FlyleafLib@3.12.3
+- pkg:nuget/FlyleafLib@3.12.8
 - pkg:nuget/FlyleafLib@3.2.0
 - pkg:nuget/FlyleafLib@3.2.1
 - pkg:nuget/FlyleafLib@3.2.2
