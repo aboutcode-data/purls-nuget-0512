@@ -1,1 +1,2 @@
 - pkg:nuget/Resrcify.SharedKernel.UnitOfWork.Postgres@4.7.0
+- pkg:nuget/Resrcify.SharedKernel.UnitOfWork.Postgres@7.0.0
