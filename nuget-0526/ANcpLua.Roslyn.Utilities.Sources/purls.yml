@@ -14,3 +14,4 @@
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Sources@2.2.48
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Sources@3.0.1
 - pkg:nuget/ANcpLua.Roslyn.Utilities.Sources@5.0.0-preview.1
+- pkg:nuget/ANcpLua.Roslyn.Utilities.Sources@5.2.10
