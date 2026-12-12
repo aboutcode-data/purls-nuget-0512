@@ -393,3 +393,4 @@
 - pkg:nuget/Pulumi.Slack@1.0.0-alpha.1791908943
 - pkg:nuget/Pulumi.Slack@1.0.0-alpha.1793690534
 - pkg:nuget/Pulumi.Slack@1.0.0-alpha.1794380910
+- pkg:nuget/Pulumi.Slack@1.0.0-alpha.1797003281
