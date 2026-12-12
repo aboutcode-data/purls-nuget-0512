@@ -344,6 +344,8 @@
 - pkg:nuget/DotNetCore.Mapping@20.23.0
 - pkg:nuget/DotNetCore.Mapping@20.26.0
 - pkg:nuget/DotNetCore.Mapping@20.27.0
+- pkg:nuget/DotNetCore.Mapping@21.0.0
+- pkg:nuget/DotNetCore.Mapping@21.1.0
 - pkg:nuget/DotNetCore.Mapping@3.0.0
 - pkg:nuget/DotNetCore.Mapping@5.0.0
 - pkg:nuget/DotNetCore.Mapping@5.2.0
