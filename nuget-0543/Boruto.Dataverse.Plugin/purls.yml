@@ -78,3 +78,4 @@
 - pkg:nuget/Boruto.Dataverse.Plugin@1.0.5.18
 - pkg:nuget/Boruto.Dataverse.Plugin@1.0.5.23
 - pkg:nuget/Boruto.Dataverse.Plugin@1.0.5.8
+- pkg:nuget/Boruto.Dataverse.Plugin@2.0.0.7
