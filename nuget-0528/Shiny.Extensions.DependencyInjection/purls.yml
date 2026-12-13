@@ -46,3 +46,4 @@
 - pkg:nuget/Shiny.Extensions.DependencyInjection@4.0.0-beta-0063
 - pkg:nuget/Shiny.Extensions.DependencyInjection@5.2.0
 - pkg:nuget/Shiny.Extensions.DependencyInjection@5.2.1
+- pkg:nuget/Shiny.Extensions.DependencyInjection@6.0.3
