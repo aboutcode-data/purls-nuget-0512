@@ -1,0 +1,4 @@
+- pkg:nuget/Inertia.Net.Redis@1.10.2
+- pkg:nuget/Inertia.Net.Redis@1.13.2
+- pkg:nuget/Inertia.Net.Redis@1.9.4
+- pkg:nuget/Inertia.Net.Redis@1.9.6
