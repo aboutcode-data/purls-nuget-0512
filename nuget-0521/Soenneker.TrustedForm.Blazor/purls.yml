@@ -25,6 +25,7 @@
 - pkg:nuget/Soenneker.TrustedForm.Blazor@11.0.574
 - pkg:nuget/Soenneker.TrustedForm.Blazor@11.0.576
 - pkg:nuget/Soenneker.TrustedForm.Blazor@11.0.580
+- pkg:nuget/Soenneker.TrustedForm.Blazor@11.0.585
 - pkg:nuget/Soenneker.TrustedForm.Blazor@3.0.1
 - pkg:nuget/Soenneker.TrustedForm.Blazor@3.0.10
 - pkg:nuget/Soenneker.TrustedForm.Blazor@3.0.11
