@@ -266,4 +266,5 @@
 - pkg:nuget/Elvia.Ifs.Extensions.Api.Client.DependencyInjection@1.1.4
 - pkg:nuget/Elvia.Ifs.Extensions.Api.Client.DependencyInjection@1.1.8
 - pkg:nuget/Elvia.Ifs.Extensions.Api.Client.DependencyInjection@1.2.0
+- pkg:nuget/Elvia.Ifs.Extensions.Api.Client.DependencyInjection@1.2.18
 - pkg:nuget/Elvia.Ifs.Extensions.Api.Client.DependencyInjection@1.2.9
