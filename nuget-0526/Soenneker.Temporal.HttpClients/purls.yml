@@ -10,6 +10,8 @@
 - pkg:nuget/Soenneker.Temporal.HttpClients@11.0.200
 - pkg:nuget/Soenneker.Temporal.HttpClients@11.0.202
 - pkg:nuget/Soenneker.Temporal.HttpClients@11.0.205
+- pkg:nuget/Soenneker.Temporal.HttpClients@11.0.211
+- pkg:nuget/Soenneker.Temporal.HttpClients@11.0.212
 - pkg:nuget/Soenneker.Temporal.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Temporal.HttpClients@4.0.105
 - pkg:nuget/Soenneker.Temporal.HttpClients@4.0.117
