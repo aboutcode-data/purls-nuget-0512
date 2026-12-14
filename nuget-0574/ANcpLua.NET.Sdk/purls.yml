@@ -24,3 +24,5 @@
 - pkg:nuget/ANcpLua.NET.Sdk@5.1.12
 - pkg:nuget/ANcpLua.NET.Sdk@5.1.19
 - pkg:nuget/ANcpLua.NET.Sdk@6.0.1
+- pkg:nuget/ANcpLua.NET.Sdk@6.2.0
+- pkg:nuget/ANcpLua.NET.Sdk@6.2.1
