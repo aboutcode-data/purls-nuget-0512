@@ -85,3 +85,5 @@
 - pkg:nuget/StockSharp.Algo.Analytics@5.0.9
 - pkg:nuget/StockSharp.Algo.Analytics@5.0.94
 - pkg:nuget/StockSharp.Algo.Analytics@5.0.95
+- pkg:nuget/StockSharp.Algo.Analytics@5.0.98
+- pkg:nuget/StockSharp.Algo.Analytics@5.0.99
