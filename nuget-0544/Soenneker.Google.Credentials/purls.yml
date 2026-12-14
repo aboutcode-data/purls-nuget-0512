@@ -14,6 +14,9 @@
 - pkg:nuget/Soenneker.Google.Credentials@11.0.2710
 - pkg:nuget/Soenneker.Google.Credentials@11.0.2716
 - pkg:nuget/Soenneker.Google.Credentials@11.0.2722
+- pkg:nuget/Soenneker.Google.Credentials@11.0.2729
+- pkg:nuget/Soenneker.Google.Credentials@11.0.2733
+- pkg:nuget/Soenneker.Google.Credentials@11.0.2736
 - pkg:nuget/Soenneker.Google.Credentials@2.1.1
 - pkg:nuget/Soenneker.Google.Credentials@2.1.10
 - pkg:nuget/Soenneker.Google.Credentials@2.1.100
