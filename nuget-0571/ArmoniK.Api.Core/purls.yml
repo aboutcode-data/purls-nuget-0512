@@ -2535,12 +2535,14 @@
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-jfcppharmonizestringview.12.4c61b467
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovateallminorpatch.1.858670e9
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovateallminorpatch.14.9b768ff4
+- pkg:nuget/ArmoniK.Api.Core@3.30.1-renovateallminorpatch.14.fe040df0
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovateangularnpm.1.e5ce897f
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovateangularnpm.12.15713e96
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovategithubactions.1.57dc2134
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovategithubactions.1.65cad9a0
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovategithubactions.12.2f822f09
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovategithubactions.14.46277619
+- pkg:nuget/ArmoniK.Api.Core@3.30.1-renovatejavamaven.14.db97825d
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovatemajorwebnpm.1.81360e71
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovatenpmglobvulnerability.1.c9f88304
 - pkg:nuget/ArmoniK.Api.Core@3.30.1-renovatenpmprotobufjsvulnerability.1.fe249473

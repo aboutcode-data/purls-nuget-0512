@@ -23,6 +23,7 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@11.0.517
 - pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@11.0.518
 - pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@11.0.528
+- pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@11.0.535
 - pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Subscriptions@3.0.11
