@@ -5,6 +5,8 @@
 - pkg:nuget/Soenneker.Fly.Machines.HttpClients@11.0.200
 - pkg:nuget/Soenneker.Fly.Machines.HttpClients@11.0.203
 - pkg:nuget/Soenneker.Fly.Machines.HttpClients@11.0.210
+- pkg:nuget/Soenneker.Fly.Machines.HttpClients@11.0.215
+- pkg:nuget/Soenneker.Fly.Machines.HttpClients@11.0.218
 - pkg:nuget/Soenneker.Fly.Machines.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Fly.Machines.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Fly.Machines.HttpClients@4.0.114
