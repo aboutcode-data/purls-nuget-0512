@@ -165,3 +165,4 @@
 - pkg:nuget/Kentico.Xperience.SendGrid@31.8.2
 - pkg:nuget/Kentico.Xperience.SendGrid@31.9.0
 - pkg:nuget/Kentico.Xperience.SendGrid@31.9.2
+- pkg:nuget/Kentico.Xperience.SendGrid@32.0.1
