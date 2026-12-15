@@ -163,3 +163,4 @@
 - pkg:nuget/Vortice.DirectComposition@3.7.4-beta
 - pkg:nuget/Vortice.DirectComposition@3.7.5-beta
 - pkg:nuget/Vortice.DirectComposition@3.7.6-beta
+- pkg:nuget/Vortice.DirectComposition@3.9.0
