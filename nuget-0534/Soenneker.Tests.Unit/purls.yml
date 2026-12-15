@@ -155,6 +155,8 @@
 - pkg:nuget/Soenneker.Tests.Unit@11.0.1485
 - pkg:nuget/Soenneker.Tests.Unit@11.0.1493
 - pkg:nuget/Soenneker.Tests.Unit@11.0.1497
+- pkg:nuget/Soenneker.Tests.Unit@11.0.1498
+- pkg:nuget/Soenneker.Tests.Unit@11.0.1504
 - pkg:nuget/Soenneker.Tests.Unit@2.0.1
 - pkg:nuget/Soenneker.Tests.Unit@2.0.137
 - pkg:nuget/Soenneker.Tests.Unit@2.0.138
