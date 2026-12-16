@@ -61,6 +61,7 @@
 - pkg:nuget/OCI.DotNetSDK.Objectstorage@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Objectstorage@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Objectstorage@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Objectstorage@156.0.0
 - pkg:nuget/OCI.DotNetSDK.Objectstorage@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Objectstorage@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Objectstorage@17.1.0
