@@ -1090,3 +1090,4 @@
 - pkg:nuget/AWSSDK.ForecastQueryService@4.1.0
 - pkg:nuget/AWSSDK.ForecastQueryService@4.1.0.5
 - pkg:nuget/AWSSDK.ForecastQueryService@4.1.0.6
+- pkg:nuget/AWSSDK.ForecastQueryService@4.1.100
