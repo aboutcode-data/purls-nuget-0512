@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.Asana.OpenApiClientUtil@11.0.319
 - pkg:nuget/Soenneker.Asana.OpenApiClientUtil@11.0.327
 - pkg:nuget/Soenneker.Asana.OpenApiClientUtil@11.0.328
+- pkg:nuget/Soenneker.Asana.OpenApiClientUtil@11.0.334
 - pkg:nuget/Soenneker.Asana.OpenApiClientUtil@4.0.102
 - pkg:nuget/Soenneker.Asana.OpenApiClientUtil@4.0.105
 - pkg:nuget/Soenneker.Asana.OpenApiClientUtil@4.0.115
