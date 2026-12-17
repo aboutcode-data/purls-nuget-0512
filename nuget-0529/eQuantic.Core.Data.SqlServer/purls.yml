@@ -1,1 +1,2 @@
 - pkg:nuget/eQuantic.Core.Data.SqlServer@6.2.0
+- pkg:nuget/eQuantic.Core.Data.SqlServer@7.3.0
