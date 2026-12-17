@@ -47,6 +47,7 @@
 - pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@11.0.1244
 - pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@11.0.1246
 - pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@11.0.1248
+- pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@11.0.1253
 - pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@11.0.991
 - pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@3.0.1
 - pkg:nuget/Soenneker.ServiceBus.Receptors.MsTeams@3.0.10
