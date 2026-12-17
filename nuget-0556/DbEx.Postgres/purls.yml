@@ -17,3 +17,4 @@
 - pkg:nuget/DbEx.Postgres@3.0.0-preview-1
 - pkg:nuget/DbEx.Postgres@3.0.0-preview-2
 - pkg:nuget/DbEx.Postgres@3.4.0
+- pkg:nuget/DbEx.Postgres@3.6.0
