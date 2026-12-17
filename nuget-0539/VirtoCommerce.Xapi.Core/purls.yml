@@ -9,6 +9,7 @@
 - pkg:nuget/VirtoCommerce.Xapi.Core@3.1027.0
 - pkg:nuget/VirtoCommerce.Xapi.Core@3.1030.0
 - pkg:nuget/VirtoCommerce.Xapi.Core@3.1035.0
+- pkg:nuget/VirtoCommerce.Xapi.Core@3.1038.0-alpha.252-vcst-7351
 - pkg:nuget/VirtoCommerce.Xapi.Core@3.800.0
 - pkg:nuget/VirtoCommerce.Xapi.Core@3.800.0-alpha.2-vcst-1352
 - pkg:nuget/VirtoCommerce.Xapi.Core@3.800.0-alpha.3-vcst-1352
