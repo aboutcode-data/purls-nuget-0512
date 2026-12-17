@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Bunny.OpenApiClient@11.0.117
 - pkg:nuget/Soenneker.Bunny.OpenApiClient@11.0.127
 - pkg:nuget/Soenneker.Bunny.OpenApiClient@11.0.128
+- pkg:nuget/Soenneker.Bunny.OpenApiClient@11.0.141
 - pkg:nuget/Soenneker.Bunny.OpenApiClient@4.0.12
 - pkg:nuget/Soenneker.Bunny.OpenApiClient@4.0.14
 - pkg:nuget/Soenneker.Bunny.OpenApiClient@4.0.18
