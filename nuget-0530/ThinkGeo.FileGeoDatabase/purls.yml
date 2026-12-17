@@ -1317,3 +1317,4 @@
 - pkg:nuget/ThinkGeo.FileGeoDatabase@15.1.0-beta041
 - pkg:nuget/ThinkGeo.FileGeoDatabase@15.1.0-beta042
 - pkg:nuget/ThinkGeo.FileGeoDatabase@15.1.0-beta043
+- pkg:nuget/ThinkGeo.FileGeoDatabase@15.2.0-beta015
