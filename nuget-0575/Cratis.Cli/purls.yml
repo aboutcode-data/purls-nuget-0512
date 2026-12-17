@@ -34,6 +34,7 @@
 - pkg:nuget/Cratis.Cli@3.165.9
 - pkg:nuget/Cratis.Cli@3.166.0
 - pkg:nuget/Cratis.Cli@3.18.0
+- pkg:nuget/Cratis.Cli@3.180.0
 - pkg:nuget/Cratis.Cli@3.21.2
 - pkg:nuget/Cratis.Cli@3.22.1
 - pkg:nuget/Cratis.Cli@3.28.3
