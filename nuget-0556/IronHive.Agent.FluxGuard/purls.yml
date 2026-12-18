@@ -7,3 +7,4 @@
 - pkg:nuget/IronHive.Agent.FluxGuard@0.52.5
 - pkg:nuget/IronHive.Agent.FluxGuard@0.55.0
 - pkg:nuget/IronHive.Agent.FluxGuard@0.71.0
+- pkg:nuget/IronHive.Agent.FluxGuard@0.96.0
