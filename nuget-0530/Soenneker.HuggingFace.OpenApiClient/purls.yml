@@ -11,4 +11,5 @@
 - pkg:nuget/Soenneker.HuggingFace.OpenApiClient@11.0.55
 - pkg:nuget/Soenneker.HuggingFace.OpenApiClient@11.0.76
 - pkg:nuget/Soenneker.HuggingFace.OpenApiClient@11.0.77
+- pkg:nuget/Soenneker.HuggingFace.OpenApiClient@11.0.79
 - pkg:nuget/Soenneker.HuggingFace.OpenApiClient@4.0.9
