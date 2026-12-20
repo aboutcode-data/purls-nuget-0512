@@ -8,6 +8,12 @@
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.225
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.226
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.227
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.230
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.233
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.234
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.239
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.240
+- pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@11.0.249
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@4.0.11
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@4.0.112
 - pkg:nuget/Soenneker.Deduplication.SlidingWindow.Registry@4.0.127
