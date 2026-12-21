@@ -86,3 +86,4 @@
 - pkg:nuget/Microsoft.Windows.SDK.Win32Metadata@63.0.31-preview
 - pkg:nuget/Microsoft.Windows.SDK.Win32Metadata@64.0.22-preview
 - pkg:nuget/Microsoft.Windows.SDK.Win32Metadata@68.0.4-preview
+- pkg:nuget/Microsoft.Windows.SDK.Win32Metadata@71.0.60-preview
