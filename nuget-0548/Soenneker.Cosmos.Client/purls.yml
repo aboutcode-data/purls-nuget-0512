@@ -405,6 +405,7 @@
 - pkg:nuget/Soenneker.Cosmos.Client@11.0.3932
 - pkg:nuget/Soenneker.Cosmos.Client@11.0.3936
 - pkg:nuget/Soenneker.Cosmos.Client@11.0.3946
+- pkg:nuget/Soenneker.Cosmos.Client@11.0.3954
 - pkg:nuget/Soenneker.Cosmos.Client@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Client@2.0.2
 - pkg:nuget/Soenneker.Cosmos.Client@2.0.3
