@@ -27,3 +27,4 @@
 - pkg:nuget/Eternet.Build.Workspaces.Worker@2.8.50
 - pkg:nuget/Eternet.Build.Workspaces.Worker@2.8.59
 - pkg:nuget/Eternet.Build.Workspaces.Worker@2.8.61
+- pkg:nuget/Eternet.Build.Workspaces.Worker@2.8.62
