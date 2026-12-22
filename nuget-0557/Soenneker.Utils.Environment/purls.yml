@@ -156,6 +156,7 @@
 - pkg:nuget/Soenneker.Utils.Environment@11.0.829
 - pkg:nuget/Soenneker.Utils.Environment@11.0.834
 - pkg:nuget/Soenneker.Utils.Environment@11.0.841
+- pkg:nuget/Soenneker.Utils.Environment@11.0.843
 - pkg:nuget/Soenneker.Utils.Environment@2.0.1
 - pkg:nuget/Soenneker.Utils.Environment@2.0.151
 - pkg:nuget/Soenneker.Utils.Environment@2.0.152
