@@ -14,4 +14,5 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Keycloak.Extensions@17.0.0-preview.1.261120-0454
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Keycloak.Extensions@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Keycloak.Extensions@17.0.1-beta.1222
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Keycloak.Extensions@17.0.1-beta.1226
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Keycloak.Extensions@9.9.0-beta.427
