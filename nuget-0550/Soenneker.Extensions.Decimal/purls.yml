@@ -79,6 +79,8 @@
 - pkg:nuget/Soenneker.Extensions.Decimal@11.0.641
 - pkg:nuget/Soenneker.Extensions.Decimal@11.0.644
 - pkg:nuget/Soenneker.Extensions.Decimal@11.0.647
+- pkg:nuget/Soenneker.Extensions.Decimal@11.0.648
+- pkg:nuget/Soenneker.Extensions.Decimal@11.0.649
 - pkg:nuget/Soenneker.Extensions.Decimal@2.0.1
 - pkg:nuget/Soenneker.Extensions.Decimal@2.0.2
 - pkg:nuget/Soenneker.Extensions.Decimal@2.0.3
