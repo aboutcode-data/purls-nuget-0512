@@ -1,3 +1,6 @@
+- pkg:nuget/Webority.Security.AzureMonitor@0.103.2
+- pkg:nuget/Webority.Security.AzureMonitor@0.105.0
+- pkg:nuget/Webority.Security.AzureMonitor@0.106.0
 - pkg:nuget/Webority.Security.AzureMonitor@0.72.0
 - pkg:nuget/Webority.Security.AzureMonitor@0.74.0
 - pkg:nuget/Webority.Security.AzureMonitor@0.76.0
