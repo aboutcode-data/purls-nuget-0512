@@ -13,6 +13,9 @@
 - pkg:nuget/Soenneker.Neon.HttpClients@11.0.200
 - pkg:nuget/Soenneker.Neon.HttpClients@11.0.211
 - pkg:nuget/Soenneker.Neon.HttpClients@11.0.222
+- pkg:nuget/Soenneker.Neon.HttpClients@11.0.227
+- pkg:nuget/Soenneker.Neon.HttpClients@11.0.231
+- pkg:nuget/Soenneker.Neon.HttpClients@11.0.233
 - pkg:nuget/Soenneker.Neon.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Neon.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Neon.HttpClients@4.0.105
