@@ -7,6 +7,8 @@
 - pkg:nuget/Soenneker.Plex.OpenApiClientUtil@11.0.270
 - pkg:nuget/Soenneker.Plex.OpenApiClientUtil@11.0.275
 - pkg:nuget/Soenneker.Plex.OpenApiClientUtil@11.0.278
+- pkg:nuget/Soenneker.Plex.OpenApiClientUtil@11.0.281
+- pkg:nuget/Soenneker.Plex.OpenApiClientUtil@11.0.286
 - pkg:nuget/Soenneker.Plex.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Plex.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Plex.OpenApiClientUtil@4.0.111
