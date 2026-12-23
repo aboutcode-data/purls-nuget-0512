@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.OpenRouter.HttpClients@11.0.217
 - pkg:nuget/Soenneker.OpenRouter.HttpClients@11.0.220
 - pkg:nuget/Soenneker.OpenRouter.HttpClients@11.0.224
+- pkg:nuget/Soenneker.OpenRouter.HttpClients@11.0.231
 - pkg:nuget/Soenneker.OpenRouter.HttpClients@4.0.100
 - pkg:nuget/Soenneker.OpenRouter.HttpClients@4.0.103
 - pkg:nuget/Soenneker.OpenRouter.HttpClients@4.0.112
