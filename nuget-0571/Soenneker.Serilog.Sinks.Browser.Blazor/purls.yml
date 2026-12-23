@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@11.0.492
 - pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@11.0.494
 - pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@11.0.499
+- pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@11.0.501
 - pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@3.0.1
 - pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@3.0.10
 - pkg:nuget/Soenneker.Serilog.Sinks.Browser.Blazor@3.0.100
