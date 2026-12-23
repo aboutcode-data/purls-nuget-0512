@@ -312,6 +312,8 @@
 - pkg:nuget/Soenneker.Tests.FixturedUnit@11.0.2780
 - pkg:nuget/Soenneker.Tests.FixturedUnit@11.0.2784
 - pkg:nuget/Soenneker.Tests.FixturedUnit@11.0.2789
+- pkg:nuget/Soenneker.Tests.FixturedUnit@11.0.2790
+- pkg:nuget/Soenneker.Tests.FixturedUnit@11.0.2794
 - pkg:nuget/Soenneker.Tests.FixturedUnit@2.0.1
 - pkg:nuget/Soenneker.Tests.FixturedUnit@2.0.2
 - pkg:nuget/Soenneker.Tests.FixturedUnit@2.0.294
