@@ -1,0 +1,3 @@
+- pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.14
+- pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.19
+- pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.7
