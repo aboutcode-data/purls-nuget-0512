@@ -71,3 +71,4 @@
 - pkg:nuget/uno.roslyn.adhoc.host@3.4.0-dev.930
 - pkg:nuget/uno.roslyn.adhoc.host@3.4.0-dev.968
 - pkg:nuget/uno.roslyn.adhoc.host@3.4.0-dev.991
+- pkg:nuget/uno.roslyn.adhoc.host@3.4.569
