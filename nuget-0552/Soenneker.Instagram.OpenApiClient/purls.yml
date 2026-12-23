@@ -1,4 +1,5 @@
 - pkg:nuget/Soenneker.Instagram.OpenApiClient@11.0.112
+- pkg:nuget/Soenneker.Instagram.OpenApiClient@11.0.117
 - pkg:nuget/Soenneker.Instagram.OpenApiClient@11.0.47
 - pkg:nuget/Soenneker.Instagram.OpenApiClient@11.0.48
 - pkg:nuget/Soenneker.Instagram.OpenApiClient@11.0.72
