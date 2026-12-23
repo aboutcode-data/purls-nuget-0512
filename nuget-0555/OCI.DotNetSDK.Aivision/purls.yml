@@ -51,6 +51,7 @@
 - pkg:nuget/OCI.DotNetSDK.Aivision@150.0.0
 - pkg:nuget/OCI.DotNetSDK.Aivision@151.0.0
 - pkg:nuget/OCI.DotNetSDK.Aivision@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Aivision@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Aivision@32.0.0
 - pkg:nuget/OCI.DotNetSDK.Aivision@32.1.0
 - pkg:nuget/OCI.DotNetSDK.Aivision@32.2.0
