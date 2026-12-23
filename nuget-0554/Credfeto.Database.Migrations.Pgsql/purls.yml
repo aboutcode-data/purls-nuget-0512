@@ -95,3 +95,5 @@
 - pkg:nuget/Credfeto.Database.Migrations.Pgsql@1.2.251.3214-main
 - pkg:nuget/Credfeto.Database.Migrations.Pgsql@1.2.251.3215-main
 - pkg:nuget/Credfeto.Database.Migrations.Pgsql@1.2.251.3216-main
+- pkg:nuget/Credfeto.Database.Migrations.Pgsql@1.2.251.3235-main
+- pkg:nuget/Credfeto.Database.Migrations.Pgsql@1.2.251.3236-main
