@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@11.0.587
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@11.0.591
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@11.0.592
+- pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@11.0.596
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@3.0.1
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@3.0.10
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Messages.MsTeams@3.0.100
