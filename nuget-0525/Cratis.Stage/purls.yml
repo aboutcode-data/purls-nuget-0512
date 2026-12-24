@@ -100,3 +100,5 @@
 - pkg:nuget/Cratis.Stage@6.90.0
 - pkg:nuget/Cratis.Stage@6.93.0
 - pkg:nuget/Cratis.Stage@6.95.0
+- pkg:nuget/Cratis.Stage@6.96.2
+- pkg:nuget/Cratis.Stage@6.97.0
