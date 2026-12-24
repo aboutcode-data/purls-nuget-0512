@@ -111,6 +111,7 @@
 - pkg:nuget/Tinyhand@0.143.2
 - pkg:nuget/Tinyhand@0.15.0
 - pkg:nuget/Tinyhand@0.15.1
+- pkg:nuget/Tinyhand@0.152.0
 - pkg:nuget/Tinyhand@0.16.0
 - pkg:nuget/Tinyhand@0.16.1
 - pkg:nuget/Tinyhand@0.17.0
