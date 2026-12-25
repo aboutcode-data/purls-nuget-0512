@@ -82,6 +82,7 @@
 - pkg:nuget/Waher.Script@2.13.1
 - pkg:nuget/Waher.Script@2.13.2
 - pkg:nuget/Waher.Script@2.13.3
+- pkg:nuget/Waher.Script@2.15.5
 - pkg:nuget/Waher.Script@2.2.0
 - pkg:nuget/Waher.Script@2.2.1
 - pkg:nuget/Waher.Script@2.2.2
