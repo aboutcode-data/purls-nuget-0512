@@ -1,5 +1,6 @@
 - pkg:nuget/DotCraft.Sdk@0.16.2
 - pkg:nuget/DotCraft.Sdk@0.18.3
+- pkg:nuget/DotCraft.Sdk@0.24.1
 - pkg:nuget/DotCraft.Sdk@0.4.2
 - pkg:nuget/DotCraft.Sdk@0.5.8
 - pkg:nuget/DotCraft.Sdk@0.6.1
