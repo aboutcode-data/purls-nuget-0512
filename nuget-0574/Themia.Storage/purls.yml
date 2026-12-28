@@ -28,3 +28,5 @@
 - pkg:nuget/Themia.Storage@0.79.0
 - pkg:nuget/Themia.Storage@0.8.2
 - pkg:nuget/Themia.Storage@0.8.3
+- pkg:nuget/Themia.Storage@0.82.0
+- pkg:nuget/Themia.Storage@0.83.0

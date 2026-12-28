@@ -30,3 +30,4 @@
 - pkg:nuget/Themia.SourceGenerator@0.73.4
 - pkg:nuget/Themia.SourceGenerator@0.8.2
 - pkg:nuget/Themia.SourceGenerator@0.8.3
+- pkg:nuget/Themia.SourceGenerator@0.83.0
