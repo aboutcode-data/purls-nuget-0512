@@ -122,3 +122,4 @@
 - pkg:nuget/ZeroQL@8.0.0-preview.3
 - pkg:nuget/ZeroQL@8.0.0-preview.4
 - pkg:nuget/ZeroQL@8.0.0-preview.5
+- pkg:nuget/ZeroQL@9.0.0-preview.1
