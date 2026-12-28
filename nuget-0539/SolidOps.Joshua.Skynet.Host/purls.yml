@@ -1,3 +1,8 @@
+- pkg:nuget/SolidOps.Joshua.Skynet.Host@1.10.0
+- pkg:nuget/SolidOps.Joshua.Skynet.Host@1.10.1
+- pkg:nuget/SolidOps.Joshua.Skynet.Host@1.12.2
+- pkg:nuget/SolidOps.Joshua.Skynet.Host@1.13.0
+- pkg:nuget/SolidOps.Joshua.Skynet.Host@1.14.0
 - pkg:nuget/SolidOps.Joshua.Skynet.Host@1.5.1
 - pkg:nuget/SolidOps.Joshua.Skynet.Host@1.5.2
 - pkg:nuget/SolidOps.Joshua.Skynet.Host@1.5.8
