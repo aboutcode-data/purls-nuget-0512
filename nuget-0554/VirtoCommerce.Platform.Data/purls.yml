@@ -261,6 +261,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Data@3.1116.0
 - pkg:nuget/VirtoCommerce.Platform.Data@3.1122.0
 - pkg:nuget/VirtoCommerce.Platform.Data@3.1123.0
+- pkg:nuget/VirtoCommerce.Platform.Data@3.1125.0-alpha.13534-vcst-7370
 - pkg:nuget/VirtoCommerce.Platform.Data@3.12.0
 - pkg:nuget/VirtoCommerce.Platform.Data@3.12.0-alpha.11485
 - pkg:nuget/VirtoCommerce.Platform.Data@3.12.0-alpha.11487
