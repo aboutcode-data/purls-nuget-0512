@@ -60,5 +60,7 @@
 - pkg:nuget/Kronikol.Extensions.Npgsql@5.38.2
 - pkg:nuget/Kronikol.Extensions.Npgsql@5.4.2
 - pkg:nuget/Kronikol.Extensions.Npgsql@5.41.0
+- pkg:nuget/Kronikol.Extensions.Npgsql@5.43.0
+- pkg:nuget/Kronikol.Extensions.Npgsql@5.44.0
 - pkg:nuget/Kronikol.Extensions.Npgsql@5.6.0
 - pkg:nuget/Kronikol.Extensions.Npgsql@5.7.3
