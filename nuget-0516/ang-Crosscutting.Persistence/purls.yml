@@ -64,3 +64,4 @@
 - pkg:nuget/ang-Crosscutting.Persistence@1.5.0.7
 - pkg:nuget/ang-Crosscutting.Persistence@1.5.0.8
 - pkg:nuget/ang-Crosscutting.Persistence@1.5.0.9
+- pkg:nuget/ang-Crosscutting.Persistence@1.6.0
