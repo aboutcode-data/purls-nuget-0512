@@ -4,6 +4,8 @@
 - pkg:nuget/FluxIndex.Core@0.111.0
 - pkg:nuget/FluxIndex.Core@0.112.0
 - pkg:nuget/FluxIndex.Core@0.113.0
+- pkg:nuget/FluxIndex.Core@0.116.0
+- pkg:nuget/FluxIndex.Core@0.117.1
 - pkg:nuget/FluxIndex.Core@0.13.1
 - pkg:nuget/FluxIndex.Core@0.13.19
 - pkg:nuget/FluxIndex.Core@0.2.14
