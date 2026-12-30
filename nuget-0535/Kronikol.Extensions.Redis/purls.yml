@@ -60,5 +60,6 @@
 - pkg:nuget/Kronikol.Extensions.Redis@5.35.2
 - pkg:nuget/Kronikol.Extensions.Redis@5.4.2
 - pkg:nuget/Kronikol.Extensions.Redis@5.41.0
+- pkg:nuget/Kronikol.Extensions.Redis@5.43.0
 - pkg:nuget/Kronikol.Extensions.Redis@5.6.0
 - pkg:nuget/Kronikol.Extensions.Redis@5.7.3
