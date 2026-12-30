@@ -13,6 +13,9 @@
 - pkg:nuget/Soenneker.JavaScript.Minifier@11.0.149
 - pkg:nuget/Soenneker.JavaScript.Minifier@11.0.152
 - pkg:nuget/Soenneker.JavaScript.Minifier@11.0.164
+- pkg:nuget/Soenneker.JavaScript.Minifier@11.0.167
+- pkg:nuget/Soenneker.JavaScript.Minifier@11.0.168
+- pkg:nuget/Soenneker.JavaScript.Minifier@11.0.171
 - pkg:nuget/Soenneker.JavaScript.Minifier@11.0.34
 - pkg:nuget/Soenneker.JavaScript.Minifier@11.0.41
 - pkg:nuget/Soenneker.JavaScript.Minifier@11.0.44
