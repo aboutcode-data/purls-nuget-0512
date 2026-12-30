@@ -1,0 +1,5 @@
+- pkg:nuget/YotsubaShader.WgslSyntax@0.8.1
+- pkg:nuget/YotsubaShader.WgslSyntax@0.9.2
+- pkg:nuget/YotsubaShader.WgslSyntax@0.9.7
+- pkg:nuget/YotsubaShader.WgslSyntax@1.1.2
+- pkg:nuget/YotsubaShader.WgslSyntax@1.1.3
