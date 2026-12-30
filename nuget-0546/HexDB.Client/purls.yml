@@ -11,3 +11,5 @@
 - pkg:nuget/HexDB.Client@2.7.3
 - pkg:nuget/HexDB.Client@2.9.0
 - pkg:nuget/HexDB.Client@3.1.0
+- pkg:nuget/HexDB.Client@3.2.5
+- pkg:nuget/HexDB.Client@3.3.3
