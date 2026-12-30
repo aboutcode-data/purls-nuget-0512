@@ -16,6 +16,7 @@
 - pkg:nuget/LYSoft.Libs.AspNetCore@1.0.6
 - pkg:nuget/LYSoft.Libs.AspNetCore@1.0.7
 - pkg:nuget/LYSoft.Libs.AspNetCore@1.0.8
+- pkg:nuget/LYSoft.Libs.AspNetCore@11.1.5
 - pkg:nuget/LYSoft.Libs.AspNetCore@6.0.0
 - pkg:nuget/LYSoft.Libs.AspNetCore@6.0.1
 - pkg:nuget/LYSoft.Libs.AspNetCore@6.0.2
