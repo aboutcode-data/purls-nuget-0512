@@ -3,4 +3,5 @@
 - pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.48
 - pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.53
 - pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.54
+- pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.56
 - pkg:nuget/TNagy.EntityFrameworkCore.RelationalInMemory@0.0.0.7
