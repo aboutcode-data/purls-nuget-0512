@@ -21,6 +21,7 @@
 - pkg:nuget/Rhino.Testing@8.0.27-beta
 - pkg:nuget/Rhino.Testing@8.0.28-beta
 - pkg:nuget/Rhino.Testing@8.0.3-beta
+- pkg:nuget/Rhino.Testing@8.0.31-beta
 - pkg:nuget/Rhino.Testing@8.0.4-beta
 - pkg:nuget/Rhino.Testing@8.0.5-beta
 - pkg:nuget/Rhino.Testing@8.0.6-beta
@@ -29,6 +30,7 @@
 - pkg:nuget/Rhino.Testing@8.0.9-beta
 - pkg:nuget/Rhino.Testing@9.0.0-beta
 - pkg:nuget/Rhino.Testing@9.0.1-beta
+- pkg:nuget/Rhino.Testing@9.0.12-beta
 - pkg:nuget/Rhino.Testing@9.0.2-beta
 - pkg:nuget/Rhino.Testing@9.0.3-beta
 - pkg:nuget/Rhino.Testing@9.0.4-beta
