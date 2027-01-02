@@ -175,3 +175,4 @@
 - pkg:nuget/Expressif@2.93.1
 - pkg:nuget/Expressif@3.0.0
 - pkg:nuget/Expressif@3.1.2
+- pkg:nuget/Expressif@3.5.1
