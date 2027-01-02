@@ -7,3 +7,5 @@
 - pkg:nuget/NextSyncListener@9.7.92
 - pkg:nuget/NextSyncListener@9.7.96
 - pkg:nuget/NextSyncListener@9.7.97
+- pkg:nuget/NextSyncListener@9.8.3
+- pkg:nuget/NextSyncListener@9.8.4
