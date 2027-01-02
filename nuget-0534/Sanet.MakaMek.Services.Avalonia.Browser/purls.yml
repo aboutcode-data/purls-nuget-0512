@@ -61,3 +61,5 @@
 - pkg:nuget/Sanet.MakaMek.Services.Avalonia.Browser@0.69.6-preview
 - pkg:nuget/Sanet.MakaMek.Services.Avalonia.Browser@0.70.14-preview
 - pkg:nuget/Sanet.MakaMek.Services.Avalonia.Browser@0.70.15-preview
+- pkg:nuget/Sanet.MakaMek.Services.Avalonia.Browser@0.71.11-preview
+- pkg:nuget/Sanet.MakaMek.Services.Avalonia.Browser@0.71.8-preview
