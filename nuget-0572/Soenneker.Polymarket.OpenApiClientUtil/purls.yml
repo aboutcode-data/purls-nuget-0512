@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@11.0.210
 - pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@11.0.212
 - pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@11.0.214
+- pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@11.0.216
 - pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@4.0.104
 - pkg:nuget/Soenneker.Polymarket.OpenApiClientUtil@4.0.110

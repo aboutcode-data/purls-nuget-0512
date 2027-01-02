@@ -29,4 +29,6 @@
 - pkg:nuget/FileFlux@0.65.1
 - pkg:nuget/FileFlux@0.69.0
 - pkg:nuget/FileFlux@0.75.0
+- pkg:nuget/FileFlux@0.79.0
+- pkg:nuget/FileFlux@0.81.0
 - pkg:nuget/FileFlux@0.9.4
